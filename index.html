@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Akarsh Vijjapu - Computer Science Engineer building scalable systems, AI/ML applications, and modern web solutions.">
+    <title>Akarsh Vijjapu — Computer Science Engineer</title>
+    <link rel="icon" href="assets/fevicon logo.jpg" type="image/jpeg">
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Akarsh Vijjapu — Computer Science Engineer">
+    <meta property="og:description"
+        content="Computer Science Engineer building scalable systems, AI/ML applications, and modern web solutions.">
+    <meta property="og:image" content="assets/ME.jpeg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Akarsh Vijjapu — Computer Science Engineer">
+    <meta name="twitter:description"
+        content="Computer Science Engineer building scalable systems, AI/ML applications, and modern web solutions.">
+    <meta name="twitter:image" content="assets/ME.jpeg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.tailwindcss.com">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <script>
+        try {
+            if (sessionStorage.getItem("skipWelcomeSplash") === "true") {
+                document.documentElement.classList.add("skip-welcome");
+            }
+        } catch (e) {}
+    </script>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Structured Data (Person) -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Akarsh Vijjapu",
+            "image": "assets/ME.jpeg",
+            "jobTitle": "Computer Science Engineer",
+            "description": "Backend-focused Computer Science Engineer passionate about designing scalable systems and building impactful digital solutions.",
+            "email": "mailto:akarshvijjapu@gmail.com",
+            "sameAs": [
+                "https://www.linkedin.com/in/akarshvijjapu/",
+                "https://github.com/akarsh277"
+            ]
+        }
+    </script>
+</head>
+
+<body class="mesh-gradient loading">
+
+    <a href="#home" class="skip-link">Skip to content</a>
+
+    <!-- =================== WELCOME ANIMATION (SPLASH SCREEN) =================== -->
+    <div id="welcome-screen"
+        class="fixed inset-0 z-[9999] bg-black flex items-center justify-center select-none pointer-events-auto overflow-hidden"
+        style="background-color: #000000;">
+        <!-- The Ball -->
+        <div id="welcome-ball" class="welcome-ball animate"></div>
+
+        <!-- Text Container positioned at center -->
+        <div
+            class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center justify-center w-full px-6">
+            <h1 id="welcome-text"
+                class="text-3xl sm:text-5xl md:text-7xl font-light text-white tracking-[0.2em] sm:tracking-[0.4em] uppercase text-center opacity-0 scale-95 pointer-events-none transition-all duration-1000 ease-out select-none">
+                WELCOME
+            </h1>
+        </div>
+    </div>
+
+    <!-- =================== CURSOR =================== -->
+    <div id="cursor-ring"></div>
+    <div id="hero-cursor" aria-hidden="true">Know More ↗</div>
+
+    <!-- =================== FLOATING HEADER =================== -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-[#f4f5f6]/85 backdrop-blur-md border-b border-black/5 px-6 py-4"
+        id="main-header">
+        <div class="container mx-auto flex items-center justify-between max-w-6xl">
+            <a href="#home" class="text-2xl font-black tracking-tighter text-black uppercase transition btn-hover-line"
+                id="logo">Akarsh</a>
+            <div class="flex items-center gap-8">
+                <span class="hidden md:inline text-sm font-medium text-zinc-500 italic">Success is built through
+                    consistency, not convenience.</span>
+                <a href="about.html"
+                    class="text-sm font-bold uppercase tracking-wider text-black transition btn-hover-line">About</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- =================== HERO =================== -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden pt-24">
+        <canvas id="hero-canvas" class="absolute inset-0 pointer-events-none z-0 opacity-40"></canvas>
+
+
+        <div class="container mx-auto px-6 relative z-10">
+            <!-- Large bold centered name at the top of Hero -->
+            <div id="hero-name" class="text-center mb-12 max-w-5xl mx-auto">
+                <h1 id="hero-title"
+                    class="text-[8vw] sm:text-[6vw] md:text-7xl lg:text-[7rem] font-black uppercase tracking-tight leading-none select-none whitespace-nowrap text-zinc-950">
+                    Akarsh Vijjapu
+                </h1>
+                <span class="text-xs font-bold uppercase tracking-[0.25em] text-zinc-400 block mt-3">Computer Science
+                    Engineer</span>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center w-full max-w-6xl mx-auto">
+
+                <!-- Left Column: Metrics -->
+                <div id="hero-left"
+                    class="flex flex-col gap-6 text-center lg:text-left items-center lg:items-start order-3 lg:order-1">
+                    <div class="flex items-center justify-center lg:justify-start gap-4">
+                        <span class="text-6xl md:text-7xl font-black text-black">3+</span>
+                        <div class="flex flex-col text-left">
+                            <span class="text-xs font-bold uppercase tracking-wider text-zinc-400">Completed</span>
+                            <span class="text-sm font-bold text-zinc-900 uppercase">Real World Projects</span>
+                        </div>
+                    </div>
+                    <p class="text-zinc-600 text-base leading-relaxed max-w-sm lg:max-w-none">
+                        Hands-on Experience building real-world Systems, AI/ML Applications, and Modern Web
+                        Solutions.
+                    </p>
+                </div>
+
+                <!-- Center Column: Portrait Image -->
+                <div id="hero-center" class="flex justify-center order-1 lg:order-2">
+                    <div class="hero-photo-wrapper w-full max-w-[280px] sm:max-w-[320px]">
+                        <a href="about.html" aria-label="Know more about Akarsh Vijjapu"
+                            class="hero-photo-container block relative w-full aspect-[3/4] rounded-[32px] overflow-hidden border border-black/5 shadow-2xl group hover:scale-[1.02] hover:-rotate-[15deg] transition-transform duration-500 origin-center">
+                            <img src="assets/ME.jpeg" alt="Akarsh" fetchpriority="high" decoding="async"
+                                class="w-full h-full object-cover">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent">
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Intro -->
+                <div id="hero-right"
+                    class="flex flex-col gap-6 text-center lg:text-left items-center lg:items-start order-2 lg:order-3">
+                    <p class="text-zinc-600 text-base leading-relaxed max-w-sm lg:max-w-none">
+                        Hi, I'm Akarsh, a Full-Stack Software Developer passionate about designing scalable backend
+                        systems and crafting seamless user experiences.
+                    </p>
+                    <p class="text-zinc-600 text-base leading-relaxed">
+                        Computer Science Engineer &amp; <span id="typewriter"
+                            class="font-semibold text-black typewriter"></span>
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center gap-4 mt-2">
+                        <a href="#projects"
+                            class="px-8 py-4 rounded-full border border-zinc-200 bg-white text-zinc-900 font-semibold transition hover:bg-zinc-50 flex items-center gap-2 group work-btn whitespace-nowrap">
+                            View My Work
+                            <i data-lucide="arrow-up-right"
+                                class="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform"></i>
+                        </a>
+                        <a href="https://akarsh277.github.io/resume/Akarsh_Vijjapu_Resume.pdf" target="_blank"
+                            rel="noopener noreferrer"
+                            class="px-8 py-4 rounded-full bg-zinc-950 text-white font-semibold transition flex items-center gap-2 group resume-btn">
+                            Resume
+                            <i data-lucide="download"
+                                class="w-4 h-4 group-hover:translate-y-0.5 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =================== HOMEPAGE ABOUT ME (DARK THEMED) =================== -->
+    <section id="about-me-home" class="py-32 bg-black text-white relative overflow-hidden"
+        style="background-color: #000000;">
+        <div class="container mx-auto px-6 max-w-6xl relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-4 gap-12 lg:gap-16">
+                <!-- Left: Section Title -->
+                <div class="lg:col-span-1">
+                    <h2 class="text-3xl md:text-4xl font-bold uppercase tracking-tight text-white">
+                        About Me
+                    </h2>
+                </div>
+
+                <!-- Right: Bio + Metrics -->
+                <div class="lg:col-span-3 flex flex-col gap-12">
+                    <p class="text-zinc-300 text-xl md:text-2xl leading-relaxed font-light">
+                        I’m Akarsh, a Full-Stack Software Developer and a Computer Science Engineer passionate about
+                        building scalable server-side systems and end-to-end web applications. With a solid foundation
+                        in
+                        Java problem solving, Python/FastAPI backend architecture, and AI/ML integration, I build
+                        reliable and
+                        production-ready applications from real-time APIs and databases to responsive user interfaces.
+                    </p>
+
+                    <!-- Metrics Row (Flat, Un-boxed) -->
+                    <div
+                        class="grid grid-cols-1 sm:grid-cols-3 gap-8 pt-8 border-t border-zinc-800 text-center sm:text-left">
+                        <div class="flex flex-col items-center sm:items-start gap-2">
+                            <span class="text-5xl md:text-6xl font-black text-white stat-value" data-target="3"
+                                data-suffix="+">3+</span>
+                            <span class="text-xs font-bold uppercase tracking-widest text-zinc-500">Projects</span>
+                        </div>
+                        <div class="flex flex-col items-center sm:items-start gap-2">
+                            <span class="text-5xl md:text-6xl font-black text-white stat-value" data-target="2"
+                                data-suffix="+">2+</span>
+                            <span class="text-xs font-bold uppercase tracking-widest text-zinc-500">Hackathon
+                                Experience</span>
+                        </div>
+                        <div class="flex flex-col items-center sm:items-start gap-2">
+                            <span class="text-5xl md:text-6xl font-black text-white stat-value" data-target="8"
+                                data-suffix="+">8+</span>
+                            <span class="text-xs font-bold uppercase tracking-widest text-zinc-500">CGPA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================== SERVICES =================== -->
+    <section id="services-home" class="py-32 border-b border-black/5">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <span class="section-tag bg-black/5 border-black/10 text-black">What I Offer</span>
+            <h2 class="text-3xl sm:text-5xl md:text-6xl font-black tracking-tight mt-4 mb-4 uppercase text-black">
+                My <span class="text-gradient">Services</span>
+            </h2>
+            <div class="glow-line mb-12 ml-0 max-w-[120px]"></div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Service Card 1 (was 4) -->
+                <div class="glass p-8 rounded-3xl border border-black/5 hover:border-black/10 transition-all duration-300 flex flex-col gap-6 hover:-translate-y-1 service-card reveal"
+                    style="transition-delay: 0ms;">
+                    <div class="flex items-center justify-between">
+                        <!-- Index Box: Same Format -->
+                        <span
+                            class="service-number text-xs font-bold font-mono px-3 py-1 border border-zinc-300 rounded text-zinc-500 transition-colors duration-300">01</span>
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-2xl font-black tracking-tight text-zinc-950 uppercase mb-2">Full Stack System
+                            Integration
+                        </h3>
+                        <p class="text-zinc-600 text-base leading-relaxed">
+                            Creating complete web solutions by connecting responsive frontend interfaces with powerful
+                            backend services to deliver smooth and scalable user experiences.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service Card 2 (was 2) -->
+                <div class="glass p-8 rounded-3xl border border-black/5 hover:border-black/10 transition-all duration-300 flex flex-col gap-6 hover:-translate-y-1 service-card reveal"
+                    style="transition-delay: 100ms;">
+                    <div class="flex items-center justify-between">
+                        <!-- Index Box: Same Format -->
+                        <span
+                            class="service-number text-xs font-bold font-mono px-3 py-1 border border-zinc-300 rounded text-zinc-500 transition-colors duration-300">02</span>
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-2xl font-black tracking-tight text-zinc-950 uppercase mb-2">AI & Intelligent
+                            Systems
+                        </h3>
+                        <p class="text-zinc-600 text-base leading-relaxed">
+                            Building intelligent digital solutions by integrating AI/ML concepts, automation
+                            workflows, and data-driven decision-making into real-world applications.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service Card 3 (was 1) -->
+                <div class="glass p-8 rounded-3xl border border-black/5 hover:border-black/10 transition-all duration-300 flex flex-col gap-6 hover:-translate-y-1 service-card reveal"
+                    style="transition-delay: 200ms;">
+                    <div class="flex items-center justify-between">
+                        <!-- Index Box: Same Format -->
+                        <span
+                            class="service-number text-xs font-bold font-mono px-3 py-1 border border-zinc-300 rounded text-zinc-500 transition-colors duration-300">03</span>
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-2xl font-black tracking-tight text-zinc-950 uppercase mb-2">Backend
+                            Development</h3>
+                        <p class="text-zinc-600 text-base leading-relaxed">
+                            Building scalable, efficient, and production-ready backend systems using modern
+                            technologies with a focus on clean architecture, database design, and API development.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Service Card 4 (was 3) -->
+                <div class="glass p-8 rounded-3xl border border-black/5 hover:border-black/10 transition-all duration-300 flex flex-col gap-6 hover:-translate-y-1 service-card reveal"
+                    style="transition-delay: 300ms;">
+                    <div class="flex items-center justify-between">
+                        <!-- Index Box: Same Format -->
+                        <span
+                            class="service-number text-xs font-bold font-mono px-3 py-1 border border-zinc-300 rounded text-zinc-500 transition-colors duration-300">04</span>
+                    </div>
+                    <div class="mt-4">
+                        <h3 class="text-2xl font-black tracking-tight text-zinc-950 uppercase mb-2">API & Database
+                            Engineering</h3>
+                        <p class="text-zinc-600 text-base leading-relaxed">
+                            Developing robust RESTful APIs and structured database systems with efficient data handling,
+                            authentication, validation, and seamless client-server communication.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =================== EXPERIENCE =================== -->
+    <section id="experience" class="py-32 bg-black text-white" style="background-color: #000000;">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <p class="section-tag bg-zinc-900 border-zinc-800 text-zinc-400 reveal">Where I've Contributed</p>
+            <h2
+                class="text-3xl sm:text-5xl md:text-6xl font-black tracking-tight mt-4 mb-4 reveal uppercase text-white">
+                Work <span class="text-zinc-400">Experience</span>
+            </h2>
+            <div class="glow-line reveal mb-12 ml-0 max-w-[120px]"
+                style="background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);"></div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8" id="experience-list"></div>
+        </div>
+    </section>
+
+    <!-- =================== CERTIFICATIONS =================== -->
+    <section id="certifications" class="py-32">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <p class="section-tag reveal">Verified Skills</p>
+            <h2 class="text-3xl sm:text-5xl md:text-6xl font-black tracking-tight mb-4 reveal uppercase text-black">
+                Professional <span class="text-gradient">Certifications</span>
+            </h2>
+            <div class="glow-line reveal mb-4"></div>
+            <div id="certifications-grid"
+                class="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                <!-- injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- =================== PROJECTS =================== -->
+    <section id="projects" class="pt-16 pb-32 bg-black text-white relative overflow-hidden"
+        style="background-color: #000000;">
+        <div class="container mx-auto px-6 max-w-6xl relative z-10">
+            <p class="section-tag bg-zinc-900 border-zinc-800 text-zinc-400 reveal">What I've Built</p>
+            <h2 class="text-3xl sm:text-5xl md:text-6xl font-black tracking-tight mb-4 reveal uppercase text-white">
+                Featured <span class="text-zinc-400">Projects</span>
+            </h2>
+            <div class="glow-line reveal mb-16 ml-0 max-w-[120px]"
+                style="background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);"></div>
+        </div>
+        <div id="focus-rail" class="focus-rail" tabindex="0" role="region" aria-roledescription="carousel"
+            aria-label="Featured projects carousel">
+            <!-- injected by JS -->
+        </div>
+    </section>
+
+    <!-- =================== CONTACT =================== -->
+    <section id="contact" class="py-32">
+        <div class="container mx-auto px-6">
+            <div class="glass rounded-[40px] p-8 md:p-16 relative overflow-hidden reveal">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-zinc-200/40 blur-[80px] rounded-full"></div>
+                <div class="absolute bottom-0 left-0 w-64 h-64 bg-zinc-200/40 blur-[80px] rounded-full"></div>
+
+                <!-- 3D Bot Background (lazy-loaded via JS to keep initial load light) -->
+                <div id="spline-wrap"
+                    class="absolute right-0 bottom-0 w-full md:w-[450px] h-[350px] md:h-[450px] z-0 pointer-events-none opacity-50 select-none scale-125 origin-top">
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-16 relative z-10">
+                    <div>
+                        <p class="section-tag">Get In Touch</p>
+                        <h2 class="text-3xl sm:text-5xl font-bold mb-6 tracking-tight mt-4 text-black">
+                            Let's build <br /><span class="text-gradient">something great</span>.
+                        </h2>
+                        <p class="text-zinc-600 mb-12 max-w-md leading-relaxed">
+                            I'm currently looking for new opportunities and collaborations.
+                            Whether you have a question or just want to say hi, my inbox is always open.
+                        </p>
+
+                        <div class="space-y-6">
+                            <div class="flex items-center gap-4 group">
+                                <div
+                                    class="w-12 h-12 rounded-2xl glass flex items-center justify-center group-hover:bg-zinc-950 group-hover:text-white transition-all">
+                                    <i data-lucide="mail" class="w-5 h-5 text-zinc-900 group-hover:text-white"></i>
+                                </div>
+                                <div>
+                                    <p class="text-[10px] text-zinc-500 uppercase tracking-widest">Email Me</p>
+                                    <a href="mailto:akarshvijjapu@gmail.com"
+                                        class="font-medium text-zinc-900 hover:text-black transition-colors break-all text-sm sm:text-base">akarshvijjapu@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4 group">
+                                <div
+                                    class="w-12 h-12 rounded-2xl glass flex items-center justify-center group-hover:bg-zinc-950 group-hover:text-white transition-all">
+                                    <svg xmlns="http://www.w3.org/2000/svg"
+                                        class="w-5 h-5 text-zinc-900 group-hover:text-white" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                                        <rect x="2" y="9" width="4" height="12" />
+                                        <circle cx="4" cy="4" r="2" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <p class="text-[10px] text-zinc-500 uppercase tracking-widest">Connect</p>
+                                    <a href="https://www.linkedin.com/in/akarshvijjapu/" target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="font-medium text-zinc-900 hover:text-black transition-colors">linkedin.com/in/akarshvijjapu</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form id="contact-form" class="space-y-4" novalidate>
+                        <input type="text" name="website" id="hp-field" class="hp-field" tabindex="-1"
+                            autocomplete="off" aria-hidden="true">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div class="space-y-2">
+                                <label
+                                    class="text-[10px] font-bold uppercase tracking-widest text-zinc-500 ml-1">Name</label>
+                                <input required type="text" name="name" id="contact-name" placeholder="Your Name"
+                                    class="w-full bg-black/[0.02] border border-black/10 text-black rounded-2xl px-6 py-4 focus:outline-none focus:border-black placeholder:text-zinc-400 transition-colors">
+                            </div>
+                            <div class="space-y-2">
+                                <label
+                                    class="text-[10px] font-bold uppercase tracking-widest text-zinc-500 ml-1">Email</label>
+                                <input required type="email" name="email" id="contact-email"
+                                    placeholder="you@example.com"
+                                    class="w-full bg-black/[0.02] border border-black/10 text-black rounded-2xl px-6 py-4 focus:outline-none focus:border-black placeholder:text-zinc-400 transition-colors">
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <label
+                                class="text-[10px] font-bold uppercase tracking-widest text-zinc-500 ml-1">Message</label>
+                            <textarea required name="message" id="contact-message" rows="4" placeholder="Type Here..."
+                                class="w-full bg-black/[0.02] border border-black/10 text-black rounded-2xl px-6 py-4 focus:outline-none focus:border-black placeholder:text-zinc-400 transition-colors resize-none"></textarea>
+                        </div>
+                        <p id="form-status" class="hidden text-sm font-semibold" role="status" aria-live="polite"></p>
+                        <button type="submit" id="submit-btn"
+                            class="w-full py-4 rounded-2xl bg-zinc-950 text-white font-bold hover:bg-zinc-800 transition-all flex items-center justify-center gap-2">
+                            Send Message
+                            <i data-lucide="send" class="w-4 h-4"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            <!-- =================== HIRE ME BANNER =================== -->
+            <div class="mt-32 text-center py-20 border-t border-black/5">
+                <p class="text-zinc-500 text-lg md:text-xl font-medium tracking-wide mb-4">Turn Ideas into Scalable
+                    Solutions</p>
+                <a href="mailto:akarshvijjapu@gmail.com"
+                    class="inline-block text-4xl sm:text-6xl md:text-7xl lg:text-[10vw] font-black tracking-tighter text-black uppercase hover:scale-[1.04] transition-transform duration-500 select-none">
+                    LET'S &nbsp; BUILD!
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =================== BACK TO TOP (WITH CIRCULAR PROGRESS) =================== -->
+    <a href="#home" id="back-to-top" aria-label="Back to top" class="group relative flex items-center justify-center">
+        <svg class="absolute inset-0 w-full h-full -rotate-90 pointer-events-none" viewBox="0 0 48 48">
+            <circle stroke="rgba(255, 255, 255, 0.15)" stroke-width="2" fill="transparent" r="16" cx="24" cy="24" />
+            <circle id="progress-circle" stroke="#ffffff" stroke-width="2" fill="transparent" r="16" cx="24" cy="24"
+                stroke-dasharray="100.53" stroke-dashoffset="100.53" stroke-linecap="round" />
+        </svg>
+        <i data-lucide="arrow-up"
+            class="w-5 h-5 relative z-10 transition-transform group-hover:-translate-y-1 duration-300"></i>
+    </a>
+
+    <!-- =================== CERTIFICATE MODAL =================== -->
+    <div id="cert-modal"
+        class="fixed inset-0 z-[100000] bg-black/80 backdrop-blur-sm flex items-center justify-center opacity-0 pointer-events-none transition-opacity duration-300">
+        <div class="relative w-full max-w-5xl mx-4 flex items-center justify-center">
+            <button id="close-modal"
+                class="absolute -top-12 right-0 text-white hover:text-zinc-300 transition-colors cursor-pointer">
+                <i data-lucide="x" class="w-8 h-8"></i>
+            </button>
+            <img id="modal-img" src="" alt="Certificate"
+                class="max-w-full max-h-[85vh] object-contain rounded-xl shadow-2xl">
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
